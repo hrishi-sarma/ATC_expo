@@ -1,0 +1,43 @@
+{
+  "rules": {
+    "minimum_speed_ground": {
+      "value": 0,
+      "unit": "units/sec",
+      "description": "Minimum speed on ground (stationary is allowed)"
+    },
+    "maximum_speed_ground": {
+      "value": 2.0,
+      "unit": "units/sec",
+      "description": "Maximum speed on ground during taxi"
+    },
+    "minimum_speed_departure": {
+      "value": 3.0,
+      "unit": "units/sec",
+      "description": "Minimum speed during departure/takeoff roll"
+    },
+    "maximum_speed_departure": {
+      "value": 5.0,
+      "unit": "units/sec",
+      "description": "Maximum speed during departure/takeoff"
+    },
+    "runway_area": {
+      "x_min": 0,
+      "x_max": 50,
+      "y_min": 0,
+      "y_max": 20,
+      "description": "Runway boundaries"
+    },
+    "taxi_area": {
+      "x_min": 0,
+      "x_max": 50,
+      "y_min": 20,
+      "y_max": 50,
+      "description": "Taxi area boundaries"
+    },
+    "maximum_trajectory_deviation": {
+      "value": 15,
+      "unit": "degrees",
+      "description": "Maximum heading change allowed per update"
+    }
+  }
+}
