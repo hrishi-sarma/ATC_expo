@@ -1,38 +1,38 @@
 {
   "rules": {
     "minimum_speed_landing": {
-      "value": 0.8,
-      "unit": "units/sec",
+      "value": 130,
+      "unit": "km/h",
       "description": "Minimum speed during landing approach"
     },
     "maximum_speed_landing": {
-      "value": 1.5,
-      "unit": "units/sec",
+      "value": 180,
+      "unit": "km/h",
       "description": "Maximum speed during landing approach"
     },
     "minimum_speed_in_air": {
-      "value": 0.7,
-      "unit": "units/sec",
+      "value": 110,
+      "unit": "km/h",
       "description": "Minimum speed to maintain in air (excluding landing)"
     },
     "maximum_speed_in_air": {
-      "value": 2.5,
-      "unit": "units/sec",
+      "value": 300,
+      "unit": "km/h",
       "description": "Maximum speed to maintain in air"
     },
     "minimum_altitude_cruise": {
-      "value": 100,
-      "unit": "units",
+      "value": 300,
+      "unit": "meters",
       "description": "Minimum altitude for cruise phase"
     },
     "maximum_vertical_rate_descent": {
-      "value": -10,
-      "unit": "units/sec",
+      "value": -152,
+      "unit": "meters/min",
       "description": "Maximum descent rate (most negative allowed)"
     },
     "maximum_trajectory_deviation": {
-      "value": 20,
-      "unit": "degrees",
+      "value": 5,
+      "unit": "degrees/update",
       "description": "Maximum heading change allowed per update in air"
     }
   }

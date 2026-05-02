@@ -2,41 +2,43 @@
   "rules": {
     "minimum_speed_ground": {
       "value": 0,
-      "unit": "units/sec",
+      "unit": "km/h",
       "description": "Minimum speed on ground (stationary is allowed)"
     },
     "maximum_speed_ground": {
-      "value": 2.0,
-      "unit": "units/sec",
+      "value": 30,
+      "unit": "km/h",
       "description": "Maximum speed on ground during taxi"
     },
     "minimum_speed_departure": {
-      "value": 3.0,
-      "unit": "units/sec",
+      "value": 200,
+      "unit": "km/h",
       "description": "Minimum speed during departure/takeoff roll"
     },
     "maximum_speed_departure": {
-      "value": 5.0,
-      "unit": "units/sec",
+      "value": 260,
+      "unit": "km/h",
       "description": "Maximum speed during departure/takeoff"
     },
     "runway_area": {
       "x_min": 0,
-      "x_max": 50,
+      "x_max": 200,
       "y_min": 0,
-      "y_max": 20,
+      "y_max": 500,
+      "unit": "meters",
       "description": "Runway boundaries"
     },
     "taxi_area": {
-      "x_min": 0,
-      "x_max": 50,
-      "y_min": 20,
-      "y_max": 50,
+      "x_min": 200,
+      "x_max": 500,
+      "y_min": 0,
+      "y_max": 500,
+      "unit": "meters",
       "description": "Taxi area boundaries"
     },
     "maximum_trajectory_deviation": {
       "value": 15,
-      "unit": "degrees",
+      "unit": "degrees/update",
       "description": "Maximum heading change allowed per update"
     }
   }

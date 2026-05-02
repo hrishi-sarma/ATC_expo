@@ -1,0 +1,145 @@
+{
+  "aircraft_states": {
+    "AC101": {
+      "position": {
+        "x": 15,
+        "y": 65,
+        "z": 1
+      },
+      "phase": "taxi",
+      "speed": 8,
+      "heading": 90,
+      "vertical_rate": 0
+    },
+    "AC202": {
+      "position": {
+        "x": 20,
+        "y": 30,
+        "z": 25
+      },
+      "phase": "landing",
+      "speed": 180,
+      "heading": 270,
+      "vertical_rate": -5
+    },
+    "AC303": {
+      "position": {
+        "x": 50,
+        "y": 50,
+        "z": 350
+      },
+      "phase": "cruise",
+      "speed": 450,
+      "heading": 180,
+      "vertical_rate": 0
+    },
+    "AC404": {
+      "position": {
+        "x": 10,
+        "y": 10,
+        "z": 0
+      },
+      "phase": "parked",
+      "speed": 0,
+      "heading": 0,
+      "vertical_rate": 0
+    }
+  },
+  "logs": [
+    "[1762540775.6] Radar scan complete: 4 aircraft detected",
+    "[1762540775.9] ATM: Runway OCCUPIED, 2 holds issued",
+    "[1762540781.3] ATC \u2192 AC101: \"AC101, this is Ground Control clearing for taxi clearance to runway 27. Runway ...",
+    "[1762540782.0] ATC \u2192 AC202: \"AC202, this is Tower. Landing clearance held for your position. Runway 28L is c...",
+    "[1762540782.7] ATC \u2192 AC303: \"This is Air Traffic Control AC303. Aircraft at position x=50, y=50, z=350, crui...",
+    "[1762540783.1] ATC \u2192 AC404: \"This is Control Tower. AC404 parked at ground level, clearance received. No Run..."
+  ],
+  "air_radar": {
+    "scan_time": 1762540775.6082013,
+    "detected_aircraft": [
+      "AC101",
+      "AC202",
+      "AC303",
+      "AC404"
+    ]
+  },
+  "ground_radar": {
+    "scan_time": 1762540775.6082013,
+    "detected_vehicles": []
+  },
+  "ground_anomaly_results": {
+    "AC101": {
+      "anomaly_detected": false,
+      "anomaly_score": 0.0,
+      "anomaly_types": [],
+      "confidence": 0.0
+    },
+    "AC202": {
+      "anomaly_detected": false,
+      "anomaly_score": 0.0,
+      "anomaly_types": [],
+      "confidence": 0.0
+    },
+    "AC303": {
+      "anomaly_detected": false,
+      "anomaly_score": 0.0,
+      "anomaly_types": [],
+      "confidence": 0.0
+    },
+    "AC404": {
+      "anomaly_detected": false,
+      "anomaly_score": 0.0,
+      "anomaly_types": [],
+      "confidence": 0.0
+    }
+  },
+  "airspace_anomaly_results": {
+    "AC101": {
+      "anomaly_detected": false,
+      "anomaly_score": 0.0,
+      "anomaly_types": [],
+      "confidence": 0.0
+    },
+    "AC202": {
+      "anomaly_detected": false,
+      "anomaly_score": 0.0,
+      "anomaly_types": [],
+      "confidence": 0.0
+    },
+    "AC303": {
+      "anomaly_detected": false,
+      "anomaly_score": 0.0,
+      "anomaly_types": [],
+      "confidence": 0.0
+    },
+    "AC404": {
+      "anomaly_detected": false,
+      "anomaly_score": 0.0,
+      "anomaly_types": [],
+      "confidence": 0.0
+    }
+  },
+  "alerts": [],
+  "runway_status": {
+    "runway_clear": false,
+    "on_runway": [
+      "AC202"
+    ],
+    "conflicts": []
+  },
+  "clearances": {
+    "AC101": "CLEAR_TO_TAXI",
+    "AC202": "CLEAR_TO_LAND",
+    "AC303": "WAIT",
+    "AC404": "WAIT"
+  },
+  "wait_instructions": [
+    "AC303: Hold position, runway occupied by ['AC202']",
+    "AC404: Hold position, runway occupied by ['AC202']"
+  ],
+  "atc_messages": {
+    "AC101": "\"AC101, this is Ground Control clearing for taxi clearance to runway 27. Runway status is clear, with no obstructions or obstacles in sight at the end of your taxi route. Proceed with caution and confirm acceptance of cleared taxi instructions.\"",
+    "AC202": "\"AC202, this is Tower. Landing clearance held for your position. Runway 28L is cleared for landing with your speed of 180 knots and distance to the threshold at 4,500 feet. Clearance in route.\"",
+    "AC303": "\"This is Air Traffic Control AC303. Aircraft at position x=50, y=50, z=350, cruising phase. We have a clearance and are operating in the assigned airspace area. Runway 15R is available for your departure.\"",
+    "AC404": "\"This is Control Tower. AC404 parked at ground level, clearance received. No Runway Clearance Required.\""
+  }
+}

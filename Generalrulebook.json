@@ -1,0 +1,176 @@
+{
+  "emergencies": {
+    "engine_fire": {
+      "severity": "CRITICAL",
+      "immediate_actions": [
+        "Declare MAYDAY on current frequency and 121.5 MHz",
+        "Activate fire suppression system for affected engine",
+        "Shut down affected engine using emergency checklist",
+        "Divert to nearest suitable airport immediately",
+        "Notify crash fire rescue (CFR) teams on ground",
+        "Squawk 7700"
+      ],
+      "atc_response": [
+        "Clear all traffic from approach and departure paths",
+        "Issue immediate landing clearance",
+        "Alert CFR with aircraft type, fuel load, and souls on board",
+        "Assign dedicated frequency to distressed aircraft",
+        "Coordinate emergency vehicles on runway"
+      ],
+      "ground_clearance": "Runway must be fully cleared within 2 minutes of MAYDAY declaration"
+    },
+    "hijacking": {
+      "severity": "CRITICAL",
+      "indicators": [
+        "Aircraft squawking 7500",
+        "Deviation from cleared route without communication",
+        "Unusual altitude changes without ATC clearance",
+        "Pilot using duress code words"
+      ],
+      "atc_response": [
+        "Do NOT announce suspicion over open frequency",
+        "Continue normal ATC communication without alerting hijackers",
+        "Notify supervisor and security authorities immediately",
+        "Track aircraft continuously and coordinate with military if required",
+        "Provide requested routing unless it poses greater risk",
+        "Coordinate with destination airport for silent emergency response"
+      ],
+      "squawk_code": 7500,
+      "ground_clearance": "Isolate designated area away from terminals; do not allow other aircraft within 500 meters"
+    },
+    "loss_of_communication": {
+      "severity": "HIGH",
+      "squawk_code": 7600,
+      "atc_response": [
+        "Attempt contact on guard frequency 121.5 MHz",
+        "Transmit in the blind with instructions",
+        "Clear airspace along last known route",
+        "Apply standard NORDO (No Radio) procedures",
+        "Light gun signals if aircraft is visual"
+      ],
+      "light_gun_signals": {
+        "steady_green": "Cleared to land / Cleared for takeoff",
+        "flashing_green": "Return for landing / Cleared to taxi",
+        "steady_red": "Give way / Stop",
+        "flashing_red": "Airport unsafe, do not land / Taxi clear of runway",
+        "flashing_white": "Return to start / Not applicable in air",
+        "alternating_red_green": "Exercise extreme caution"
+      },
+      "separation_minimum": "Double standard separation applied to NORDO aircraft"
+    },
+    "medical_emergency": {
+      "severity": "HIGH",
+      "atc_response": [
+        "Declare priority (PAN-PAN) or emergency (MAYDAY) based on pilot report",
+        "Offer direct routing to nearest suitable airport",
+        "Notify airport medical services with estimated arrival time",
+        "Reduce workload on pilot — minimize non-essential communication",
+        "Coordinate ambulance and medical team at gate or runway"
+      ],
+      "ground_clearance": "Medical vehicle access route must be clear from runway to terminal"
+    },
+    "fuel_emergency": {
+      "severity": "HIGH",
+      "minimum_fuel_declaration": "When pilot declares MAYDAY FUEL or minimum fuel",
+      "atc_response": [
+        "Issue immediate approach and landing clearance",
+        "Provide shortest possible routing",
+        "Clear all conflicting traffic",
+        "Do not issue holding instructions",
+        "Alert CFR and have equipment standing by"
+      ],
+      "priority": "Fuel emergency aircraft gets absolute priority over all other traffic"
+    },
+    "bird_strike": {
+      "severity": "MEDIUM",
+      "atc_response": [
+        "Acknowledge pilot report",
+        "Ask pilot to confirm aircraft condition and intentions",
+        "If damage suspected, offer immediate return or divert clearance",
+        "Issue NOTAM and PIREP for bird activity",
+        "Alert wildlife control team on ground"
+      ]
+    },
+    "hydraulic_failure": {
+      "severity": "HIGH",
+      "atc_response": [
+        "Declare emergency and squawk 7700",
+        "Plan for longer runway — braking may be degraded",
+        "Alert CFR: possible brake fire or gear collapse",
+        "Provide long straight-in approach to minimize maneuvering",
+        "Clear and foam runway if gear-up landing is possible"
+      ]
+    },
+    "pressurization_failure": {
+      "severity": "HIGH",
+      "atc_response": [
+        "Expect immediate emergency descent to 10,000 ft or MEA",
+        "Clear airspace below aircraft immediately",
+        "Provide direct routing to nearest airport",
+        "Pilots will have limited time to communicate — minimize transmissions"
+      ]
+    },
+    "runway_incursion": {
+      "severity": "CRITICAL",
+      "atc_response": [
+        "Immediately instruct aircraft on runway to hold position or abort takeoff",
+        "Instruct landing aircraft to go around",
+        "Identify and stop the incurring vehicle or aircraft",
+        "Do not issue further clearances until runway is confirmed clear",
+        "File mandatory incident report"
+      ],
+      "prevention": "Confirm runway clear by visual check and surface radar before issuing takeoff or landing clearance"
+    },
+    "wind_shear": {
+      "severity": "HIGH",
+      "atc_response": [
+        "Issue wind shear alert to all aircraft on approach and departure",
+        "Pass PIREP from reporting aircraft verbatim",
+        "Offer alternate runway if wind shear is localized",
+        "Expect and accommodate go-around without delay"
+      ],
+      "ground_detection_threshold": "Speed change greater than 15 km/h within final approach segment"
+    }
+  },
+  "general_procedures": {
+    "wake_turbulence_separation": {
+      "heavy_behind_heavy": "2 minutes or 4 nautical miles",
+      "medium_behind_heavy": "3 minutes or 5 nautical miles",
+      "light_behind_heavy": "4 minutes or 6 nautical miles",
+      "description": "Minimum separation to avoid wake turbulence from preceding aircraft"
+    },
+    "go_around_procedure": {
+      "atc_response": [
+        "Acknowledge go-around immediately",
+        "Issue climb altitude and heading instructions",
+        "Sequence aircraft back into the approach pattern",
+        "Ensure no conflicting departure traffic"
+      ]
+    },
+    "runway_change": {
+      "atc_response": [
+        "Notify all aircraft of runway change with sufficient notice",
+        "Update ATIS with new active runway",
+        "Resequence all approach and departure traffic",
+        "Confirm all ground vehicles are aware of new active runway"
+      ]
+    },
+    "low_visibility_operations": {
+      "cat_i": { "decision_height": "200 ft", "visibility": "550 meters" },
+      "cat_ii": { "decision_height": "100 ft", "visibility": "300 meters" },
+      "cat_iii": { "decision_height": "0-50 ft", "visibility": "0-200 meters" },
+      "atc_response": [
+        "Activate low visibility procedures",
+        "Increase separation minima",
+        "Restrict ground movement to essential vehicles only",
+        "Confirm ILS critical area protection"
+      ]
+    },
+    "standard_squawk_codes": {
+      "VFR": 1200,
+      "emergency": 7700,
+      "loss_of_communication": 7600,
+      "hijacking": 7500
+    }
+  }
+}
